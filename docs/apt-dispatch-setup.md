@@ -12,6 +12,7 @@ Package repos call `dispatch-apt-publish.yml` after uploading release `.deb` fil
    - supermon-ng
    - saytime_weather_rb
    - sayip-reboot-halt-saypublicip
+   - asl3-rf-updater
    - internet_monitor_rb
    - cap-alert
    - CodeplugStudio

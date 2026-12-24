@@ -82,6 +82,7 @@ jobs:
           sync_repo hardenedpenguin/supermon-ng
           sync_repo hardenedpenguin/saytime_weather_rb
           sync_repo hardenedpenguin/sayip-reboot-halt-saypublicip
+          sync_repo hardenedpenguin/asl3-rf-updater
           sync_repo hardenedpenguin/internet_monitor_rb
           sync_repo hardenedpenguin/cap-alert
           sync_repo hardenedpenguin/CodeplugStudio

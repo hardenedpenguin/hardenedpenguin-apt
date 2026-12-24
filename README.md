@@ -36,6 +36,7 @@ After that, install packages with **`apt install`**, **`apt upgrade`**, and **`a
 | `supermon-ng` | [Supermon-ng](https://github.com/hardenedpenguin/supermon-ng) AllStar node monitoring dashboard |
 | `saytime-weather-rb` | [saytime_weather_rb](https://github.com/hardenedpenguin/saytime_weather_rb) time and weather announcements |
 | `sayip-node-utils` | [sayip-reboot-halt-saypublicip](https://github.com/hardenedpenguin/sayip-reboot-halt-saypublicip) SayIP, reboot, and halt via DTMF |
+| `asl3-rf-updater` | [asl3-rf-updater](https://github.com/hardenedpenguin/asl3-rf-updater) Check for and approve apt system updates over RF via DTMF |
 | `internet-monitor` | [internet_monitor_rb](https://github.com/hardenedpenguin/internet_monitor_rb) Internet connectivity monitor with audio alerts |
 | `cap-alert` | [cap-alert](https://github.com/hardenedpenguin/cap-alert) NWS weather alerts for AllStar/Asterisk nodes |
 | `codeplug-studio` | [CodeplugStudio](https://github.com/hardenedpenguin/CodeplugStudio) multi-radio Linux CPS (Anytone, nicFW, TYT), native GTK4 — replaces the old `anytone` and `nicfw` packages |
@@ -45,10 +46,10 @@ Example:
 
 ```bash
 sudo apt install skywarnplus-ng supermon-ng saytime-weather-rb internet-monitor cap-alert
-sudo NODE_NUMBER=12345 apt install sayip-node-utils
+sudo NODE_NUMBER=12345 apt install sayip-node-utils asl3-rf-updater
 ```
 
-**`sayip-node-utils`** may prompt for your node number on an interactive install. Use **`NODE_NUMBER`** for scripts or non-interactive installs.
+**`sayip-node-utils`** and **`asl3-rf-updater`** may prompt for your node number on an interactive install. Use **`NODE_NUMBER`** for scripts or non-interactive installs.
 
 ## Suite-specific packages
 
