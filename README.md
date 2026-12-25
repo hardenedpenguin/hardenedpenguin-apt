@@ -33,6 +33,7 @@ After that, install packages with **`apt install`**, **`apt upgrade`**, and **`a
 |---------|-------------|
 | `hardenedpenguin-archive-keyring` | Repository signing key and apt sources (install once via curl above) |
 | `skywarnplus-ng` | [SkywarnPlus-NG](https://github.com/hardenedpenguin/SkywarnPlus-NG) weather alerts, dashboard, and Piper voice |
+| `skywarnplus-ng-remote` | [SkywarnPlus-NG](https://github.com/hardenedpenguin/SkywarnPlus-NG/blob/main/docs/remote-nodes.md) lightweight SSH agent for remote ASL3 hosts driven by a central `skywarnplus-ng` (architecture-independent, `.deb12` / `.deb13` suite builds) |
 | `supermon-ng` | [Supermon-ng](https://github.com/hardenedpenguin/supermon-ng) AllStar node monitoring dashboard |
 | `saytime-weather-rb` | [saytime_weather_rb](https://github.com/hardenedpenguin/saytime_weather_rb) time and weather announcements |
 | `sayip-node-utils` | [sayip-reboot-halt-saypublicip](https://github.com/hardenedpenguin/sayip-reboot-halt-saypublicip) SayIP, reboot, and halt via DTMF |
@@ -46,6 +47,8 @@ Example:
 
 ```bash
 sudo apt install skywarnplus-ng supermon-ng saytime-weather-rb internet-monitor cap-alert
+# On each remote ASL3 node controlled by a central skywarnplus-ng:
+sudo apt install skywarnplus-ng-remote
 sudo NODE_NUMBER=12345 apt install sayip-node-utils asl3-rf-updater
 ```
 
